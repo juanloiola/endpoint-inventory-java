@@ -1,5 +1,7 @@
 # Endpoint Inventory (Java)
 
+[![CI](https://github.com/juanloiola/endpoint-inventory-java/actions/workflows/ci.yml/badge.svg)](https://github.com/juanloiola/endpoint-inventory-java/actions/workflows/ci.yml)
+
 Projeto de estudo: inventário de dispositivos (notebooks, desktops, celulares)
 em linha de comando, com cadastro, listagem, busca, remoção e persistência em
 arquivo CSV. Java puro, sem framework — o objetivo é praticar orientação a
