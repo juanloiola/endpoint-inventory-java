@@ -1,0 +1,22 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Compilar
+        run: javac -d out src/*.java
+      - name: Smoke test da CLI
+        run: |
+          java -cp out Main add PAT-001 notebook juan Windows11 ativo
+          java -cp out Main add PAT-002 desktop maria Ubuntu24 ativo
+          java -cp out Main list
+          java -cp out Main search maria | grep PAT-002
+          java -cp out Main remove PAT-001
